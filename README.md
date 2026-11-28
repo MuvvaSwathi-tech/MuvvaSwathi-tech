@@ -1,101 +1,30 @@
-# Hi there, I'm Swathi Muvva 👋
+# Hi, I'm Swathi Muvva 👋
 
-### Full Stack Developer | GenAI | Agentic AI | Backend Development
+### Full Stack Developer | GenAI & Agentic AI
 
-I'm a Full Stack Developer passionate about building scalable applications, solving real-world problems, and exploring AI-powered technologies.
+I build full-stack applications and backend services, and I'm exploring practical applications of Generative AI and agentic systems.
 
-- 💻 Interested in Full Stack and Backend Development
-- 🤖 Exploring Generative AI and Agentic AI
-- ☁️ Interested in Cloud Computing and Distributed Systems
-- 🧠 Strengthening my Data Structures & Algorithms and System Design skills
-- 🚀 Passionate about building impactful, real-world projects
+- 💻 Focused on full-stack and backend development
+- 🤖 Exploring GenAI, Agentic AI, and Azure AI
+- ☁️ Interested in cloud platforms and scalable systems
 
----
+## 🚀 Featured Project
+
+**[Central Docs Portal](https://github.com/MuvvaSwathi-tech/central-docs-portal)**  
+An enterprise knowledge portal for organizing, uploading, searching, and working with documents.
 
 ## 🛠️ Technical Skills
 
-### 💻 Frontend Development
-<p>
-  <img src="https://skillicons.dev/icons?i=react,js,html,css" />
-</p>
-
-### ⚙️ Backend & API Development
-<p>
-  <img src="https://skillicons.dev/icons?i=python,graphql" />
-</p>
-
-- REST API Development
-- GraphQL
-
-### 🧩 Frameworks & Libraries
-<p>
-  <img src="https://skillicons.dev/icons?i=flask,fastapi" />
-</p>
-
-- Flask
-- FastAPI
-- JUnit
-
-### ☁️ Cloud Platforms
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,azure" />
-</p>
-
-- Amazon Web Services (AWS)
-- Microsoft Azure
-
-### 🗄️ Databases
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb" />
-</p>
-
-- PostgreSQL
-- MongoDB
-
-### 🐳 DevOps & CI/CD
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes" />
-</p>
-
-- Docker
-- Kubernetes
-- CI/CD
-
-### 🤖 Artificial Intelligence
-<p>
-  <img src="https://skillicons.dev/icons?i=azure" />
-</p>
-
-- Generative AI (GenAI)
-- Agentic AI
-- Azure OpenAI
-
-### 🧠 Core Computer Science
-- Object-Oriented Programming (OOP)
-- Design Patterns
-- Data Structures & Algorithms (DSA)
-
-### 🔧 Tools & Development Environment
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,postman,vscode" />
-</p>
-
-- Git
-- GitHub
-- Postman
-- Visual Studio Code
-
----
+| Area | Technologies |
+|---|---|
+| **Languages** | Python, JavaScript, Node.js |
+| **Frontend** | React, HTML, CSS |
+| **Backend & APIs** | FastAPI, Flask, REST APIs, GraphQL |
+| **Cloud & AI** | AWS, Azure, Azure AI, GenAI, Agentic AI |
+| **Databases** | PostgreSQL, MongoDB |
+| **DevOps & Tools** | Docker, Kubernetes, CI/CD, Git, GitHub, Postman |
 
 ## 🤝 Connect With Me
 
-<p>
-  <a href="https://github.com/MuvvaSwathi-tech">
-    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://www.linkedin.com/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
-  </a>
-</p>
-
----
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/MuvvaSwathi-tech)  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/)
