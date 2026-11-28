@@ -2,27 +2,20 @@
 
 ### Full Stack Developer | GenAI & Agentic AI
 
-I build full-stack applications and backend services, and I'm exploring practical applications of Generative AI and agentic systems.
+I’m a Full Stack Developer focused on building web applications, backend services, and cloud-based solutions. I’m also exploring Generative AI and Agentic AI.
 
-- 💻 Focused on full-stack and backend development
-- 🤖 Exploring GenAI, Agentic AI, and Azure AI
-- ☁️ Interested in cloud platforms and scalable systems
+## 🛠️ My Tech Stack
 
-## 🚀 Featured Project
-
-**[Central Docs Portal](https://github.com/MuvvaSwathi-tech/central-docs-portal)**  
-An enterprise knowledge portal for organizing, uploading, searching, and working with documents.
-
-## 🛠️ Technical Skills
-
-| Area | Technologies |
+| Category | Technologies |
 |---|---|
-| **Languages** | Python, JavaScript, Node.js |
-| **Frontend** | React, HTML, CSS |
+| **Programming Languages** | Python, JavaScript, Node.js |
+| **Frontend** | React, HTML5, CSS3 |
 | **Backend & APIs** | FastAPI, Flask, REST APIs, GraphQL |
-| **Cloud & AI** | AWS, Azure, Azure AI, GenAI, Agentic AI |
 | **Databases** | PostgreSQL, MongoDB |
-| **DevOps & Tools** | Docker, Kubernetes, CI/CD, Git, GitHub, Postman |
+| **Cloud Platforms** | AWS, Microsoft Azure |
+| **AI & GenAI** | Azure AI Foundry, Generative AI, Agentic AI |
+| **DevOps & Infrastructure** | Docker, Kubernetes, Terraform, CI/CD |
+| **Developer Tools** | Git, GitHub, Postman, VS Code |
 
 ## 🤝 Connect With Me
 
