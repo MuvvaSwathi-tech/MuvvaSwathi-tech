@@ -1,6 +1,6 @@
 # Swathi Muvva
 
-**Full Stack Developer | GenAI & Agentic AI**
+**Full Stack AI Developer | GenAI & Agentic AI**
 
 I build web applications, backend services, and cloud-based solutions, with a growing focus on Generative AI and Agentic AI.
 
